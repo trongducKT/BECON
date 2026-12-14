@@ -1,0 +1,68 @@
+# Local tooling
+.codex
+.codexignore
+.agents/
+AGENTS.md
+.claude/
+CLAUDE.md
+.cursor/
+.cursorrules
+.windsurf/
+.windsurfrules
+.continue/
+.aider*
+.copilot/
+.gemini/
+GEMINI.md
+/.github/modernize/
+/.github/copilot-instructions.md
+/.github/instructions/
+/.github/prompts/
+/.github/agents/
+
+# Experiment outputs
+/comparison_runs/
+/main_result/
+/main_results/
+/wandb/
+
+# Generated result tables and plots at the repository root
+/*.csv
+/hv_convergence_*.pdf
+/hv_convergence_*.png
+/hv_convergence_*.svg
+/pareto_points_*.pdf
+/pareto_points_*.png
+/pareto_points_*.svg
+
+# Baseline experiment outputs
+/GPI_LS/results/
+/C-MORL/externals/pytorch-a2c-ppo-acktr-gail/logs/
+/C-MORL/externals/pytorch-a2c-ppo-acktr-gail/time_limit_logs/
+/C-MORL/externals/baselines/baselines/gail/result/
+
+# Model/checkpoint artifacts
+*.pt
+*.pth
+*.ckpt
+*.onnx
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# BECON outputs
+/BECON/results/
+/BECON/wandb/
+
+# COLA outputs
+/COLA/logs/
+/COLA/wandb/
+
+# Q-Pensieve outputs
+/Q-Pensieve/logs/
+/Q-Pensieve/wandb/
+
+# C-MORL outputs
+/C-MORL/results/
+/C-MORL/wandb/
